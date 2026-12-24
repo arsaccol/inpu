@@ -7,6 +7,8 @@ Demo currently hosted **[here](https://inpu.vercel.app)**.
 ---
 Select an input mode between phonographic transliteration, Gardiner codes, and hieroglyph description keywords; type away, select your hieroglyph between the set of candidates presented, and the output will be [Unicode characters](https://en.wikipedia.org/wiki/Egyptian_Hieroglyphs_(Unicode_block)) that can have common text-processing tasks performed on them, like copying and searching.
 
+**Example (Phonogram):** In the demo, select **Phonogram** under **Input Mode** and type `anx`. Select **Ankh** (S34) from the candidates to add it to the output. Use the copy button to copy the resulting Unicode text.
+
 Note that the [hieroglyph set](https://github.com/arsaccol/inpu-db/blob/main/002_hieroglyph_data.sql) is still incomplete, and we are working on expanding it.
 
 The **Manuel de Codage** mode composes quadrats with live HieroJax rendering:
